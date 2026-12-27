@@ -1,0 +1,7 @@
+AgentSpaces Connect :: Kafka
+Copyright 2026 Bad Monkey, Inc.
+
+This product includes software developed at
+Bad Monkey, Inc. (https://badmonkey.ai).
+
+It uses Spring for Apache Kafka and the Apache Kafka client (Apache License 2.0).
