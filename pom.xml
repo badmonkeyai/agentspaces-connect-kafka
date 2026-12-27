@@ -29,7 +29,7 @@
     <properties>
         <!-- The versions Spring Boot 4.2.0 manages (spring-boot-dependencies 4.2.0): pinned here, not through the Boot
              BOM, so the core's own Jackson and JUnit management stays in force. -->
-        <spring-kafka.version>4.2.0</spring-kafka.version>
+        <spring-kafka.version>4.2.1</spring-kafka.version>
         <kafka.version>4.4.0</kafka.version>
     </properties>
 
